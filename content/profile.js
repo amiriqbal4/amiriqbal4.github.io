@@ -51,5 +51,5 @@ SITE.profile = {
     { value: "Finalist", label: "Best Paper Award, IEEE/ASME AIM 2020" },
   ],
 
-  contactText: "I enjoy conversations about legged robots, model-based and learning-based control (and how to combine them), and robotics in uncertain environments. Email is the best way to reach me.",
+  contactText: "Feel free to reach out by email to discuss legged robotics, integrating model-based and learning-based control, or robotics in uncertain environments. Email is the best way to reach me.",
 };
