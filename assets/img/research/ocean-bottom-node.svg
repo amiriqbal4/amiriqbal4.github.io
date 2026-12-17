@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t">
+  <title id="t">Illustration: a vessel and a remotely operated vehicle place seismic nodes on target positions on the seabed</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f9fe"/><stop offset="1" stop-color="#e8f0fb"/></linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe0f6"/><stop offset=".55" stop-color="#9dbbe5"/><stop offset="1" stop-color="#7193cc"/></linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <marker id="aw" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <rect y="80" width="800" height="370" fill="url(#sea)"/>
+  <g fill="url(#ray)">
+    <path d="M360 82 L420 82 L520 380 L430 380 Z"/><path d="M560 82 L590 82 L680 330 L630 330 Z"/><path d="M120 82 L150 82 L230 300 L190 300 Z"/>
+  </g>
+
+  <!-- vessel -->
+  <rect x="140" y="44" width="76" height="28" rx="3" fill="#2f4363"/>
+  <g fill="#a9c7ff"><rect x="150" y="51" width="12" height="8" rx="1"/><rect x="168" y="51" width="12" height="8" rx="1"/><rect x="186" y="51" width="12" height="8" rx="1"/></g>
+  <rect x="168" y="26" width="6" height="18" fill="#2f4363"/>
+  <path d="M84 70 H316 L296 100 H110 Z" fill="#1e2b40"/>
+  <path d="M276 70 L298 28 L314 70" fill="none" stroke="#1e2b40" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="80" y="80" width="240" height="22" fill="#cfe0f6" opacity=".6"/>
+  <path d="M0 80 Q 25 74 50 80 T 100 80 T 150 80 T 200 80 T 250 80 T 300 80 T 350 80 T 400 80 T 450 80 T 500 80 T 550 80 T 600 80 T 650 80 T 700 80 T 750 80 T 800 80" fill="none" stroke="#fff" stroke-width="3"/>
+
+  <!-- tether -->
+  <path d="M300 34 C 300 150, 430 170, 486 268" fill="none" stroke="#e0a23a" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- currents -->
+  <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85" marker-end="url(#aw)">
+    <path d="M600 170 q 15 -9 30 0 t 30 0 t 30 0"/>
+    <path d="M640 214 q 15 -9 30 0 t 30 0 t 30 0"/>
+    <path d="M90 200 q 15 -9 30 0 t 30 0 t 30 0"/>
+  </g>
+  <text x="604" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#fff">uncertain currents</text>
+
+  <!-- ROV -->
+  <g>
+    <rect x="462" y="262" width="104" height="22" rx="8" fill="#ffd36b" stroke="#1e2b40" stroke-width="3"/>
+    <rect x="456" y="282" width="116" height="38" rx="10" fill="#f2b84b" stroke="#1e2b40" stroke-width="3"/>
+    <rect x="446" y="290" width="14" height="22" rx="4" fill="#2f4363"/><rect x="568" y="290" width="14" height="22" rx="4" fill="#2f4363"/>
+    <circle cx="478" cy="301" r="6" fill="#fff" stroke="#1e2b40" stroke-width="2"/>
+    <circle cx="498" cy="301" r="6" fill="#fff" stroke="#1e2b40" stroke-width="2"/>
+    <polyline points="540,318 552,338 546,352" fill="none" stroke="#1e2b40" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="552" cy="358" rx="15" ry="6.5" fill="#e07a2e" stroke="#1e2b40" stroke-width="2"/>
+  </g>
+
+  <!-- seabed -->
+  <path d="M0 396 C 120 382, 220 404, 340 393 S 560 381, 800 398 V450 H0Z" fill="#e8dcc4"/>
+  <path d="M0 396 C 120 382, 220 404, 340 393 S 560 381, 800 398" fill="none" stroke="#cbb994" stroke-width="2"/>
+  <g fill="#d8c8a6"><circle cx="70" cy="420" r="3"/><circle cx="260" cy="430" r="2.5"/><circle cx="480" cy="422" r="3"/><circle cx="700" cy="432" r="2.5"/></g>
+
+  <!-- placed nodes with their targets -->
+  <g fill="none" stroke="#2754c5" stroke-width="2" stroke-dasharray="4 4">
+    <circle cx="132" cy="389" r="15"/><circle cx="232" cy="393" r="15"/><circle cx="332" cy="393" r="15"/>
+  </g>
+  <g fill="#e07a2e" stroke="#1e2b40" stroke-width="2">
+    <ellipse cx="136" cy="389" rx="15" ry="6.5"/><ellipse cx="229" cy="393" rx="15" ry="6.5"/><ellipse cx="333" cy="393" rx="15" ry="6.5"/>
+  </g>
+  <!-- targets still to fill -->
+  <g stroke="#2754c5" stroke-width="2.5" fill="none">
+    <circle cx="652" cy="388" r="15" stroke-dasharray="4 4"/><line x1="652" y1="378" x2="652" y2="398"/><line x1="642" y1="388" x2="662" y2="388"/>
+    <circle cx="742" cy="393" r="15" stroke-dasharray="4 4"/><line x1="742" y1="383" x2="742" y2="403"/><line x1="732" y1="393" x2="752" y2="393"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#5d4d2c">
+    <text x="196" y="432">placed</text>
+    <text x="670" y="432">targets</text>
+  </g>
+</svg>

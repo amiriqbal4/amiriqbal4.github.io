@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t">
+  <title id="t">Illustration: a satellite held in a multi-link reorienting fixture with a passive drive</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f8fd"/><stop offset="1" stop-color="#e1e9f6"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.3" fill="#c7d4ea"/></pattern>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d27a"/><stop offset=".5" stop-color="#e2ad3f"/><stop offset="1" stop-color="#f3c862"/></linearGradient>
+    <marker id="ao" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e07a2e"/></marker>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#dots)" opacity=".75"/>
+
+  <!-- floor -->
+  <rect x="0" y="392" width="800" height="58" fill="#d9e3f2"/>
+  <line x1="0" y1="392" x2="800" y2="392" stroke="#b8c7de" stroke-width="2"/>
+
+  <!-- rotation arrows -->
+  <path d="M556 118 A 176 176 0 0 1 574 300" fill="none" stroke="#e07a2e" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
+  <path d="M244 300 A 176 176 0 0 1 226 118" fill="none" stroke="#e07a2e" stroke-width="4" stroke-linecap="round" marker-end="url(#ao)"/>
+
+  <!-- base, column -->
+  <rect x="300" y="364" width="200" height="30" rx="7" fill="#1e2b40"/>
+  <rect x="384" y="290" width="32" height="76" fill="#2f4363"/>
+
+  <!-- satellite -->
+  <path d="M352 120 L380 100 H496 L468 120 Z" fill="#f8de9c" stroke="#1e2b40" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M468 120 L496 100 V226 L468 246 Z" fill="#d79c2f" stroke="#1e2b40" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="352" y="120" width="116" height="126" fill="url(#foil)" stroke="#1e2b40" stroke-width="3"/>
+  <g stroke="#b98522" stroke-width="1.5" opacity=".45" fill="none"><path d="M352 152 L468 214"/><path d="M398 120 L468 158"/><path d="M352 204 L428 246"/></g>
+  <ellipse cx="420" cy="98" rx="30" ry="9" fill="#fff" stroke="#1e2b40" stroke-width="3"/>
+  <line x1="420" y1="98" x2="420" y2="76" stroke="#1e2b40" stroke-width="3"/>
+  <circle cx="420" cy="73" r="4" fill="#1e2b40"/>
+  <!-- stowed solar panels -->
+  <rect x="338" y="132" width="12" height="104" rx="2" fill="#2754c5" stroke="#1e2b40" stroke-width="2"/>
+  <rect x="470" y="140" width="10" height="96" rx="2" fill="#2754c5" stroke="#1e2b40" stroke-width="2"/>
+
+  <!-- yoke (multi-link fixture) -->
+  <polyline points="300,182 300,276 520,276 520,182" fill="none" stroke="#1e2b40" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="300" y1="182" x2="342" y2="182" stroke="#1e2b40" stroke-width="7" stroke-linecap="round"/>
+  <line x1="520" y1="182" x2="482" y2="182" stroke="#1e2b40" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#fff" stroke="#1e2b40" stroke-width="4"><circle cx="300" cy="182" r="11"/><circle cx="520" cy="182" r="11"/><circle cx="400" cy="276" r="11"/></g>
+  <line x1="400" y1="287" x2="400" y2="294" stroke="#1e2b40" stroke-width="6"/>
+
+  <!-- passive drive -->
+  <circle cx="452" cy="330" r="19" fill="none" stroke="#2754c5" stroke-width="8" stroke-dasharray="5.5 4.5"/>
+  <circle cx="452" cy="330" r="11" fill="#fff" stroke="#2754c5" stroke-width="3"/>
+  <line x1="416" y1="330" x2="433" y2="330" stroke="#2754c5" stroke-width="4"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#5d6b84">
+    <text x="484" y="354">passive drive</text>
+    <text x="96" y="214">reorienting</text>
+    <text x="96" y="234">fixture</text>
+  </g>
+</svg>

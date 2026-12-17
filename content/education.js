@@ -1,0 +1,28 @@
+SITE.education = [
+  {
+    degree: "Ph.D.",
+    field: "Mechanical Engineering",
+    school: "University of Massachusetts Lowell",
+    url: "https://www.uml.edu",
+    location: "Lowell, MA",
+    start: "2018-09",
+    end: "2024-02",
+    thesis: "Modeling, planning, and control of legged robot locomotion on dynamic surfaces",
+    advisors: "Dr. Yan Gu and Dr. Christopher Niezrecki",
+    honors: ["GPA 4.00 / 4.00", "Dean's Gold Medalist"],
+    details: [],
+  },
+  {
+    degree: "B.Tech.",
+    field: "Aerospace Engineering",
+    school: "Indian Institute of Space Science and Technology (IIST)",
+    url: "https://www.iist.ac.in",
+    location: "India",
+    start: "2008-07",
+    end: "2012-06",
+    thesis: "",
+    advisors: "",
+    honors: ["CGPA 8.96 / 10", "Gold Medalist"],
+    details: ["Relevant courses: flight control systems, navigation systems, guidance systems."],
+  },
+];
