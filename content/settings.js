@@ -14,7 +14,7 @@ SITE.settings = {
     contact: "Contact",
   },
   intros: {
-    research: "How can a robot stay balanced and precise when the ground beneath it moves? I attack that question with reduced-order models, optimization-based control and state estimation, and I validate every controller on hardware.",
+    research: "How can a robot stay balanced and perform tasks when the ground beneath it moves? I tackle this challenge by combining physics modeling, state estimation, and optimization- and learning-based control—and validating my controllers on physical hardware.",
     publications: "Peer-reviewed journal and conference papers. Click **BibTeX** to copy a citation.",
     experience: "From satellite integration at ISRO to legged-robot labs and offshore seismic robotics.",
     education: "",
