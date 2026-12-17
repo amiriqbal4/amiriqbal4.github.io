@@ -2,7 +2,7 @@ SITE.profile = {
   name: "Amir Iqbal",
   credentials: "Ph.D.",
   headline: "Robotics Researcher · Legged Locomotion & Control",
-  tagline: "I build planning, control and estimation methods that keep robots stable and precise when the world moves under them: from quadrupeds walking on oscillating platforms to robots placing seismic nodes on the deep-sea floor.",
+  tagline: "I develop planning, estimation, and control methods that keep robots stable and precise in dynamic, uncertain environments. My work spans quadrupeds walking on oscillating platforms and ankle exoskeletons assisting human locomotion.",
 
   status: "",
 
